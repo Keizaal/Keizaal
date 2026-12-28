@@ -22,12 +22,12 @@
     "DisplayVersionOnlyInInstallerView": false,
     "force_down": false,
     "links": {
-      "image": "https://keiza.al/assets/img/releases/9.0.0.png",
-      "readme": "https://keiza.al/installation",
+      "image": "https://keizaalmodlist.com/assets/img/releases/9.0.0.png",
+      "readme": "https://keizaalmodlist.com/installation",
       "download": "https://authored-files.wabbajack.org/Keizaal.wabbajack_70a91c0e-49c6-4d47-9cb5-b933bc597614",
       "machineURL": "keizaal",
       "discordURL": "https://discord.gg/eYZJFP8",
-      "websiteURL": "https://keiza.al",
+      "websiteURL": "https://keizaalmodlist.com",
       "nexusCollection": {
         "collectionId": "446937",
         "slug": "eufvlz",
