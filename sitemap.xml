@@ -3,44 +3,44 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 
   <url>
-       <loc>https://keiza.al/</loc>
-       <lastmod>2026-08-06T15:00:00+00:00</lastmod>
+       <loc>https://keizaalmodlist.com/</loc>
+       <lastmod>2026-12-28T15:00:00+00:00</lastmod>
        <changefreq>daily</changefreq>
        <priority>1.0000</priority>
   </url>
   <url>
-       <loc>https://keiza.al/installation</loc>
-       <lastmod>2026-08-06T15:00:00+00:00</lastmod>
+       <loc>https://keizaalmodlist.com/installation</loc>
+       <lastmod>2026-12-28T15:00:00+00:00</lastmod>
        <changefreq>daily</changefreq>
        <priority>0.9900</priority>
   </url>
   <url>
-       <loc>https://keiza.al/troubleshooting</loc>
-       <lastmod>2026-08-06T15:01:27+00:00</lastmod>
+       <loc>https://keizaalmodlist.com/troubleshooting</loc>
+       <lastmod>2026-12-28T15:01:27+00:00</lastmod>
        <changefreq>daily</changefreq>
        <priority>0.9750</priority>
   </url>
   <url>
-       <loc>https://keiza.al/creations</loc>
-       <lastmod>2026-08-06T15:01:27+00:00</lastmod>
+       <loc>https://keizaalmodlist.com/creations</loc>
+       <lastmod>2026-12-28T15:01:27+00:00</lastmod>
        <changefreq>daily</changefreq>
        <priority>0.9600</priority>
   </url>
   <url>
-       <loc>https://keiza.al/changelog</loc>
-       <lastmod>2026-08-06T15:00:00+00:00</lastmod>
+       <loc>https://keizaalmodlist.com/changelog</loc>
+       <lastmod>2026-12-28T15:00:00+00:00</lastmod>
        <changefreq>daily</changefreq>
        <priority>0.9450</priority>
   </url>
   <url>
-       <loc>https://keiza.al/testimonials</loc>
-       <lastmod>2026-08-06T15:01:27+00:00</lastmod>
+       <loc>https://keizaalmodlist.com/testimonials</loc>
+       <lastmod>2026-12-28T15:01:27+00:00</lastmod>
        <changefreq>daily</changefreq>
        <priority>0.9300</priority>
   </url>
   <url>
-       <loc>https://keiza.al/bugs</loc>
-       <lastmod>2026-08-06T15:01:27+00:00</lastmod>
+       <loc>https://keizaalmodlist.com/bugs</loc>
+       <lastmod>2026-12-28T15:01:27+00:00</lastmod>
        <changefreq>daily</changefreq>
        <priority>0.9150</priority>
   </url>
