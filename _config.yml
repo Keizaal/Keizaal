@@ -10,7 +10,6 @@ defaults:
       path: ""
     values:
       layout: "page"
-      image: "/assets/img/thumbnail.png"
 
 plugins:
   - jekyll-redirect-from
