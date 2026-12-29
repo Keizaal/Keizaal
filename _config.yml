@@ -6,7 +6,7 @@ site_name: "Keizaal"
 
 defaults:
   - scope:
-      path: ""
+      path: "" # an empty string here means all files in the project
     values:
       layout: "page"
       image: "/assets/img/thumbnail.png"
